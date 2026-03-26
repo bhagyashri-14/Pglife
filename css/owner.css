@@ -1,0 +1,160 @@
+/* 1. Global Reset & Typography */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif; /* Clean, modern typeface */
+}
+
+body {
+    background-color: #f8f9fa; /* Soft background for contrast */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 2. Navigation Bar (Matches code lines 11-20) */
+.navbar {
+    background: #fff;
+    padding: 1rem 8%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #007bff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #666;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #007bff;
+}
+
+/* 3. Systematic Layout (Matches code lines 22-37) */
+.registration-container {
+    display: flex;
+    max-width: 1000px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* Left Section - Image Area */
+.image-section {
+    flex: 1.2;
+    background: #e9ecef;
+}
+
+.image-section img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures "Welcome Back" image looks perfect */
+}
+
+/* Right Section - Form Area */
+.form-section {
+    flex: 1;
+    padding: 50px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.form-section h2 {
+    font-size: 28px;
+    color: #212529;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #6c757d;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+/* 4. Form Elements & Design */
+.registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.registration-form input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ced4da;
+    border-radius: 8px;
+    font-size: 16px;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+.registration-form input:focus {
+    outline: none;
+    border-color: #007bff;
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.1); /* Soft glow feedback */
+}
+
+.register-btn {
+    background-color: #007bff;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.register-btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* 5. Systematic Links */
+.footer-text {
+    margin-top: 25px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer-text a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* 6. Responsive View */
+@media (max-width: 850px) {
+    .registration-container {
+        flex-direction: column;
+        margin: 20px;
+    }
+    .image-section {
+        display: none; /* Focuses on the form for mobile users */
+    }
+}
